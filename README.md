@@ -1,6 +1,6 @@
 # día
 
-Web de soporte y política de privacidad de **día**, el registro de hábitos para iPhone sin cuentas, sin anuncios y sin conexión.
+Web de soporte y política de privacidad de **día**, el registro de hábitos para iPhone sin cuentas y sin anuncios. Los hábitos funcionan sin conexión.
 
 - Soporte: https://ezequielmenor.github.io/dia/
 - Privacidad: https://ezequielmenor.github.io/dia/privacidad.html
